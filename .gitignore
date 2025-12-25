@@ -1,0 +1,43 @@
+# Compiled object files
+*.o
+*.obj
+*.out
+
+# Shared libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.app
+
+# Dependency files
+*.d
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build directories
+build/
+dist/
+*.tar.gz
+
+# Core dumps
+core
+core.*
+
+# Temporary files
+*.tmp
+*.log
+*.dat
